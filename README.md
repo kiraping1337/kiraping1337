@@ -37,7 +37,12 @@
   </a>
 </p>
 
+---
 
+<h3 align="center">LeetCode Stats</h3>
+<p align="center">
+  <img id="preview" onload="this.classList.add('loaded')" src="https://leetcard.jacoblin.cool/kiraping1337?theme=catppuccinMocha&amp;font=Noto%20Sans%20Saurashtra&amp;ext=heatmap" class="loaded">
+</p>
 
 ---
 
